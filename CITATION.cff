@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "A transferable framework for detecting agroclimatic stress thresholds and types linked to crop-yield loss"
+authors:
+  - family-names: Saboori
+    given-names: Mojtaba
+    affiliation: "University of Oulu"
+version: "4.4"
+repository-code: "https://github.com/MojtabaSaboori1989/agroclimatic-stress-threshold-framework"
+license: MIT
+keywords:
+  - agroclimatic stress
+  - crop-yield loss
+  - stress thresholds
+  - random forest
+  - SHAP
+  - climate-risk screening
+  - Python
