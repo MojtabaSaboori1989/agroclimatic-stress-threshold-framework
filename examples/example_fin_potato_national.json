@@ -1,0 +1,15 @@
+{
+  "input": "../input_data/FIN_Potato_national.xlsx",
+  "crop": "Potato",
+  "confirm_units": true,
+  "layout": "single",
+  "split_by": null,
+  "unit_column": null,
+  "case_name": "FIN",
+  "quantiles": [
+    0.1,
+    0.9
+  ],
+  "mode": "FULL_DATA",
+  "aggregate_groups": {}
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+results/
+results_fully_nested/
+generated_aggregate_masters/
+exceedance_diagnostics/
+source_data/
+~$*
+
+combined_results/
+reporting/
+environment.txt

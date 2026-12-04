@@ -1,0 +1,13 @@
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+scikit-learn
+shap
+openpyxl
+xlsxwriter
+joblib
+pyts
+Pillow
+python-docx

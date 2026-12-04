@@ -1,0 +1,28 @@
+{
+  "input": "example_independent_no_area.csv",
+  "crop": "Example crop (synthetic)",
+  "confirm_units": true,
+  "layout": "single",
+  "split_by": "Province",
+  "unit_column": "Province",
+  "quantiles": [
+    0.1,
+    0.9
+  ],
+  "mode": "FULL_DATA",
+  "feature_columns": [
+    "CDD_7",
+    "RX5day_5",
+    "CSU_7",
+    "CWD_5",
+    "CDD_6"
+  ],
+  "feature_units": {
+    "CDD_7": "day",
+    "RX5day_5": "mm",
+    "CSU_7": "day",
+    "CWD_5": "day",
+    "CDD_6": "day"
+  },
+  "aggregate_groups": {}
+}
