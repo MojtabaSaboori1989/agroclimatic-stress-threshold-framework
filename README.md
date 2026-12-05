@@ -1,5 +1,9 @@
 # A transferable framework for detecting agroclimatic stress thresholds and types linked to crop-yield loss
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24857107.svg)](https://doi.org/10.5281/zenodo.24857107)
+
+**Archived software (v4.4):** [Zenodo](https://doi.org/10.5281/zenodo.24857107). Please cite this version when reproducing the associated study. See [CITATION.cff](CITATION.cff) for citation metadata.
+
 Companion processing code for **A transferable framework for detecting agroclimatic stress thresholds and types linked to crop-yield loss: a potato case study in Finland and the Netherlands** (European Journal of Agronomy, revised manuscript EURAGR20680R1).
 
 This package has one shared scientific engine, fixed paper-reproduction profiles and a guided new-application mode for independent or pooled spatial units. It supports the observed-yield Finland and Netherlands case studies, FULL_DATA threshold discovery and retrospective evaluation, fully nested leave-one-year-out (LOYO) evaluation, RF threshold comparison, and supplementary reporting. The package implements the main SSA-based workflow and fully nested LOYO evaluation.
