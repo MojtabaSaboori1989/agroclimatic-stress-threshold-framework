@@ -7,6 +7,8 @@ authors:
     given-names: Mojtaba
     affiliation: "University of Oulu"
 version: "4.4"
+date-released: "2026-12-05"
+doi: "10.5281/zenodo.24857107"
 repository-code: "https://github.com/MojtabaSaboori1989/agroclimatic-stress-threshold-framework"
 license: MIT
 keywords:
